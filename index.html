@@ -95,6 +95,8 @@
   .proj.c-pink  .proj-top{background:linear-gradient(140deg,#F2A7BE,#B79BDB)}
   .proj.c-enka  .proj-top{background:linear-gradient(140deg,#2F6FE0,#00205B)}
   .proj.c-teal  .proj-top{background:linear-gradient(140deg,#14B8A6,#0F5F73)}
+  .proj.c-dawn  .proj-top{background:linear-gradient(150deg,#FFB067 0%,#F0717E 55%,#7A4BA8 100%)}
+  .proj.c-frost .proj-top{background:linear-gradient(140deg,#3A4A5C,#10161F)}
   .proj-top::after{
     content:""; position:absolute; inset:0;
     background:radial-gradient(300px 120px at 80% -20%, rgba(255,255,255,.25), transparent 70%);
@@ -115,6 +117,11 @@
   .proj.c-pink  .proj-tag{color:#B4517A; background:rgba(234,166,187,.18)}
   .proj.c-enka  .proj-tag{color:#00205B; background:rgba(0,32,91,.08)}
   .proj.c-teal  .proj-tag{color:#0F766E; background:rgba(20,184,166,.12)}
+  .proj.c-dawn  .proj-tag{color:#C2410C; background:rgba(255,176,103,.18)}
+  .proj.c-frost .proj-tag{color:#2D3B4C; background:rgba(58,74,92,.10)}
+  .proj.no-link{cursor:default}
+  .proj.no-link:hover{transform:none; box-shadow:var(--shadow-card)}
+  .proj.no-link .proj-go{color:var(--faint); font-weight:600}
   .proj-desc{margin-top:11px; font-size:13.5px; color:var(--slate); line-height:1.5; flex:1}
   .proj-go{
     margin-top:14px; display:inline-flex; align-items:center; gap:7px;
@@ -218,6 +225,30 @@
       </div>
     </a>
 
+    <a class="proj c-dawn" href="https://apps.apple.com/app/id6826829538" target="_blank" rel="noopener">
+      <div class="proj-top">
+        <svg class="glyph" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a6.5 6.5 0 0 0-6.5 6.5c0 3.6 3.4 6.7 5 8h3c1.6-1.3 5-4.4 5-8A6.5 6.5 0 0 0 12 2z"/><path d="M12 2c-1.8 1.6-2.6 4-2.6 6.5 0 3 .6 6 1.1 8M12 2c1.8 1.6 2.6 4 2.6 6.5 0 3-.6 6-1.1 8"/><path d="M10.5 16.5l-.5 2.5M13.5 16.5l.5 2.5"/><rect x="9.5" y="19" width="5" height="3" rx=".8"/></svg>
+      </div>
+      <div class="proj-body">
+        <div class="proj-name">Balloon Baron: Cappadocia</div>
+        <span class="proj-tag">iOS · Oyun</span>
+        <div class="proj-desc">Kapadokya'da tek balonla başla, peri bacalarının üstünde koca bir balon şirketi kur. Uçuşları sen yap, şirketi sen yönet. Reklam, enerji ve bekleme süresi yok.</div>
+        <span class="proj-go">App Store <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+    </a>
+
+    <div class="proj c-frost no-link">
+      <div class="proj-top">
+        <svg class="glyph" width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M10 8.5v5l4-2.5z"/></svg>
+      </div>
+      <div class="proj-body">
+        <div class="proj-name">Ragnar</div>
+        <span class="proj-tag">TV · IPTV</span>
+        <div class="proj-desc">Samsung ve LG akıllı TV'ler için IPTV oynatıcı. Canlı kanallar, maç rehberi ve istatistikler, akıllı altyazı ve jenerik atlama; boşta ekranı tablolarla süsler.</div>
+        <span class="proj-go">Samsung & LG TV uygulaması</span>
+      </div>
+    </div>
+
     <a class="proj c-amber" href="https://ceude.github.io/usdtry/">
       <div class="proj-top">
         <svg class="glyph" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.2a2.4 2.4 0 0 1 2.5-1.7c1.3 0 2.3.8 2.3 1.9 0 2.4-4.8 1.6-4.8 4 0 1.1 1 1.9 2.5 1.9a2.4 2.4 0 0 0 2.5-1.7"/></svg>
@@ -242,7 +273,7 @@
       </div>
     </a>
 
-    <a class="proj c-teal" href="CREWMEISTER_LINK">
+    <a class="proj c-teal" href="https://gist.github.com/ceude/0afb1f67c63fa84d489167c173cef46d/raw/98ee32b3392fa49f9de5a5ffbe72108838b2a63c/crewmeister-bulk-fill.user.js" target="_blank" rel="noopener">
       <div class="proj-top">
         <svg class="glyph" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6M12 2v3"/></svg>
       </div>
