@@ -28,7 +28,7 @@
     background:var(--bg); color:var(--ink); min-height:100vh;
     display:flex; flex-direction:column;
   }
-  .wrap{max-width:1200px; margin:0 auto; padding:0 20px; width:100%}
+  .wrap{max-width:1440px; margin:0 auto; padding:0 20px; width:100%}
 
   /* HERO */
   .hero{
@@ -64,7 +64,8 @@
 
   /* GRID */
   main{flex:1; padding:32px 0 40px; margin-top:-38px}
-  .grid{display:grid; gap:16px; grid-template-columns:repeat(5,1fr)}
+  .grid{display:grid; gap:16px; grid-template-columns:repeat(6,1fr)}
+  @media (max-width:1200px){.grid{grid-template-columns:repeat(4,1fr)}}
   @media (max-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}}
   @media (max-width:720px){.grid{grid-template-columns:repeat(2,1fr)}}
   @media (max-width:480px){.grid{grid-template-columns:1fr}}
@@ -96,6 +97,7 @@
   .proj.c-enka  .proj-top{background:linear-gradient(140deg,#2F6FE0,#00205B)}
   .proj.c-teal  .proj-top{background:linear-gradient(140deg,#14B8A6,#0F5F73)}
   .proj.c-dawn  .proj-top{background:linear-gradient(150deg,#FFB067 0%,#F0717E 55%,#7A4BA8 100%)}
+  .proj.c-sky   .proj-top{background:linear-gradient(150deg,#5EC3F0 0%,#2F86C9 50%,#1F5E3A 100%)}
   .proj.c-frost .proj-top{background:linear-gradient(140deg,#3A4A5C,#10161F)}
   .proj-top::after{
     content:""; position:absolute; inset:0;
@@ -118,6 +120,7 @@
   .proj.c-enka  .proj-tag{color:#00205B; background:rgba(0,32,91,.08)}
   .proj.c-teal  .proj-tag{color:#0F766E; background:rgba(20,184,166,.12)}
   .proj.c-dawn  .proj-tag{color:#C2410C; background:rgba(255,176,103,.18)}
+  .proj.c-sky   .proj-tag{color:#1F6FA8; background:rgba(47,134,201,.10)}
   .proj.c-frost .proj-tag{color:#2D3B4C; background:rgba(58,74,92,.10)}
   .proj.no-link{cursor:default}
   .proj.no-link:hover{transform:none; box-shadow:var(--shadow-card)}
@@ -270,6 +273,18 @@
         <div class="proj-name">Crewmeister Otomatik Doldurucu</div>
         <span class="proj-tag">İş · Otomasyon</span>
         <div class="proj-desc">Crewmeister'da çalışma saatlerini tek tek girmek yerine otomatik doldurur. Zaman kaydını saniyeler içinde bitir.</div>
+        <span class="proj-go">Aç <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+    </a>
+
+    <a class="proj c-sky" href="https://claude.ai/artifact/NpiRjeX8iX34Wog4pDqdUU" target="_blank" rel="noopener">
+      <div class="proj-top">
+        <svg class="glyph" width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5L12 4l9 5.5-9 5.5z"/><path d="M3 9.5v5L12 20l9-5.5v-5"/><path d="M12 15v5"/></svg>
+      </div>
+      <div class="proj-body">
+        <div class="proj-name">Stade Altstadt 3D</div>
+        <span class="proj-tag">3D · Stade</span>
+        <div class="proj-desc">Stade'nin tarihi Altstadt'ını 3D gez. Arabaya atla sokaklarında sür, ya da in ve yaya olarak dolaş. Tarayıcıda çalışır, kurulum yok.</div>
         <span class="proj-go">Aç <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </div>
     </a>
